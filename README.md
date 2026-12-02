@@ -9,3 +9,5 @@
 <img width="1920" height="1080" alt="螢幕擷取畫面 2026-11-11 144029" src="https://github.com/user-attachments/assets/0a5962f7-d132-4509-9e31-68e15816e756" />
 <img width="1920" height="1080" alt="螢幕擷取畫面 2026-11-18 145630" src="https://github.com/user-attachments/assets/9dad545c-de98-49a2-88e8-cc6087bf7bfc" />
 <img width="1920" height="1080" alt="螢幕擷取畫面 2026-11-25 155457" src="https://github.com/user-attachments/assets/b3cb0ded-4957-4245-a383-faa9b6616427" />
+<img width="1920" height="1080" alt="螢幕擷取畫面 2026-12-02 144000" src="https://github.com/user-attachments/assets/8e6d984a-5357-4a1a-9c0a-7c10ab1dbe24" />
+<img width="1920" height="1080" alt="螢幕擷取畫面 2026-12-02 145035" src="https://github.com/user-attachments/assets/92dd9b7d-6a4c-482b-b4b1-a53ceb95c31f" />
